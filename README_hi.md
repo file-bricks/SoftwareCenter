@@ -198,7 +198,7 @@ SoftwareCenter व्यापक **file-bricks** डेस्कटॉप ट�
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | PDF पासवर्ड और अनलॉक टूल | मूल फ़ाइल बदले बिना PDF खोलने वाली स्थानीय यूटिलिटी |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | ऑटोमेशन स्टार्टअप गेट | डेस्कटॉप वर्कस्टेशन एनवायरनमेंट को अचानक शुरू होने वाले कामों से बचाता है |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | AST स्रोत-कोड विश्लेषक | Python डेस्कटॉप टूल और मॉड्यूल का स्थिर विश्लेषण |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | एजेंट संचार पुल | बिना अतिरिक्त निर्भरताओं के संदेश और परिवहन adapters |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | एजेंट संचार पुल | बिना अतिरिक्त निर्भरताओं के संदेश और परिवहन adapters |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | डेस्कटॉप ओपन-सोर्स छत्र-संगठन | मानक, शासन और पैकेजिंग का साझा ढाँचा |
 
 <a id="discovery-context"></a>

@@ -198,7 +198,7 @@ SoftwareCenter fait partie de la collection plus large d’outils de bureau **fi
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | Outil d’aide aux mots de passe et au déverrouillage PDF | Utilitaire local de déverrouillage PDF qui ne modifie pas le fichier d’origine |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | Barrière de démarrage pour l’automatisation | Protège les environnements de travail de bureau contre les démarrages en rafale |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | Analyseur de code source fondé sur l’AST | Analyse statique des outils et modules de bureau Python |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | Pont de communication entre agents | Adaptateurs de messagerie et de transport sans dépendances |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | Pont de communication entre agents | Adaptateurs de messagerie et de transport sans dépendances |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | Fédération open source de produits de bureau | Normes, gouvernance et empaquetage |
 
 <a id="discovery-context"></a>

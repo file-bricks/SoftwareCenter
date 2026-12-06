@@ -200,7 +200,7 @@ SoftwareCenter は、より広い **file-bricks** デスクトップツール群
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | PDF のパスワード解除とロック解除 | 非破壊で動作するローカルPDFロック解除ツール |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | 自動化の起動ゲート | デスクトップワークステーション環境で起動の急増を防ぎます |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | AST ソースコードアナライザー | Python デスクトップツールとモジュールの静的解析 |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | エージェント間通信ブリッジ | 依存関係ゼロのメッセージングとトランスポートアダプター |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | エージェント間通信ブリッジ | 依存関係ゼロのメッセージングとトランスポートアダプター |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | オープンソースデスクトップ製品の傘下組織 | 標準、ガバナンス、パッケージングを統括 |
 
 <a id="discovery-context"></a>
