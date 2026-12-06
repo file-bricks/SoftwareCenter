@@ -526,24 +526,31 @@ def _startfile_in_dir(path: str, workdir: str | None) -> None:
         os.startfile(path)  # letzter Fallback ohne Arbeitsverzeichnis
 
 
-def open_file(path: str) -> None:
+def launch_target(path: str, *, use_qt: bool = True) -> None:
+    """Start a URL, file or application without any dialog.
+
+    Raises ``FileNotFoundError`` for a missing local path and ``OSError`` when the
+    launch itself fails. ``use_qt=False`` keeps the call free of Qt, so it is safe
+    in a process that never constructed a ``QApplication`` (headless CLI).
+    """
     if is_web_url(path):
+        if use_qt:
+            try:
+                if QDesktopServices.openUrl(QUrl(path)):
+                    return
+            except Exception:
+                pass
+        import webbrowser
         try:
-            if QDesktopServices.openUrl(QUrl(path)):
-                return
-        except Exception:
-            pass
-        try:
-            import webbrowser
-            webbrowser.open(path)
-            return
-        except Exception as e:
-            QMessageBox.critical(None, t("Fehler beim Starten"), f"{t('Konnte nicht starten:')}\n{path}\n\n{e}")
-            return
+            opened = webbrowser.open(path)
+        except Exception as exc:
+            raise OSError(str(exc)) from exc
+        if not opened and not use_qt:
+            raise OSError(f"Kein Browser verfügbar für: {path}")
+        return
 
     if not os.path.exists(path):
-        QMessageBox.warning(None, t("Datei nicht gefunden"), f"{t('Pfad existiert nicht:')}\n{path}")
-        return
+        raise FileNotFoundError(path)
     try:
         if sys.platform.startswith("win"):
             # Windows: Arbeitsverzeichnis = Ordner der Ziel-Datei (wie "Ausfuehren in"
@@ -563,6 +570,19 @@ def open_file(path: str) -> None:
                 subprocess.Popen([path])
             else:
                 subprocess.Popen(["xdg-open", path])
+    except OSError:
+        raise
+    except Exception as exc:
+        raise OSError(str(exc)) from exc
+
+
+def open_file(path: str) -> None:
+    """GUI entry point: start ``path`` and report failures in a message box."""
+    if not is_web_url(path) and not os.path.exists(path):
+        QMessageBox.warning(None, t("Datei nicht gefunden"), f"{t('Pfad existiert nicht:')}\n{path}")
+        return
+    try:
+        launch_target(path)
     except Exception as e:
         QMessageBox.critical(None, t("Fehler beim Starten"), f"{t('Konnte nicht starten:')}\n{path}\n\n{e}")
 

@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased] - 2026-12-06 (Headless CLI Review Fixes)
+
+### Fixed
+- **Headless `launch`:** The CLI no longer calls the GUI helper `open_file()`. A failed launch used to open a `QMessageBox` in a process without `QApplication`, which aborted the interpreter. The new `launch_target()` raises instead; the CLI answers with exit code `1` and a JSON error.
+- **`--json` with invalid arguments:** Exit code `2` now comes with a JSON error object on stdout; the usage text stays on stderr.
+- **`boards close`:** Closing a board left of the selected one no longer moves the selection to a different board.
+
 ## [Unreleased] - 2026-11-24 (P-022 Dual-Use Headless CLI, Product Skill & Profile Hardening)
 
 ### Added

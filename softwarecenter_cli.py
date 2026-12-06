@@ -391,7 +391,13 @@ def _handle_boards(args, settings: QSettings, state: dict) -> tuple[int, dict, l
             raise ValueError(f"Board ist bereits geschlossen: {board['name']}")
         if len(state["tabs"]) <= 1:
             raise ValueError("Der letzte aktive Tab kann nicht geschlossen werden.")
-        closed = state["tabs"].pop(int(key))
+        closed_index = int(key)
+        closed = state["tabs"].pop(closed_index)
+        # Keep the selection on the same board: every tab right of the closed one moves left.
+        if closed_index < state["current_tab"]:
+            state["current_tab"] -= 1
+        elif state["current_tab"] >= len(state["tabs"]):
+            state["current_tab"] = len(state["tabs"]) - 1
         closed_rec = {
             "id": closed["id"],
             "name": closed["name"],
@@ -665,7 +671,8 @@ def _handle_launch(args, state: dict) -> tuple[int, dict, list[str]]:
 
     if not exists:
         raise LookupError(f"Ziel existiert nicht: {target_path}")
-    sc.open_file(target_path)
+    # Headless: no QApplication exists here, so the launch must not touch Qt widgets.
+    sc.launch_target(target_path, use_qt=False)
     return 0, {"ok": True, "launched": target_path}, [f"Gestartet: {target_path}"]
 
 
@@ -685,7 +692,11 @@ def cli_main(argv: Sequence[str] | None = None, default_profile=None) -> int:
     try:
         args = parser.parse_args(raw_argv)
     except SystemExit as exc:
-        return int(exc.code) if isinstance(exc.code, int) else (0 if exc.code is None else 2)
+        code = int(exc.code) if isinstance(exc.code, int) else (0 if exc.code is None else 2)
+        if code != 0 and as_json_hint:
+            # argparse already wrote the usage text to stderr; stdout still owes the JSON contract.
+            return _emit_error("Ungültige Argumente (Details auf stderr).", True, code=code)
+        return code
 
     as_json = bool(args.json)
     profile, settings = _open_settings(args.profile, args.settings_file)
