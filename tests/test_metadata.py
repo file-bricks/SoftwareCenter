@@ -291,7 +291,7 @@ def test_sibling_ecosystem_table_links():
         "https://github.com/doc-bricks/USR_PDFunlock",
         "https://github.com/dev-bricks/safe-start-for-codex",
         "https://github.com/dev-bricks/MethodenAnalyser",
-        "https://github.com/ellmos-ai/connectors",
+        "https://github.com/open201miles/connectors",
         "https://github.com/open-bricks",
     ]
     for filename in ALL_READMES:

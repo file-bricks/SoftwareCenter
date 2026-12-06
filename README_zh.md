@@ -194,7 +194,7 @@ SoftwareCenter 是更大的 **file-bricks** 桌面工具集合和 **open-bricks*
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | PDF 密码与解锁工具 | 非破坏性的本地 PDF 解锁实用程序 |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | 自动化启动闸门 | 保护桌面工作站环境，避免启动负载突增 |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | AST 源码分析器 | 面向 Python 桌面工具和模块的静态分析 |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | 代理通信桥接器 | 零依赖消息与传输适配器 |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | 代理通信桥接器 | 零依赖消息与传输适配器 |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | 桌面开源计划 | 标准、治理与打包计划 |
 
 ## 搜索发现背景

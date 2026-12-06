@@ -198,7 +198,7 @@ O SoftwareCenter faz parte da coleção mais ampla de ferramentas de desktop **f
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | Ferramenta para senhas e desbloqueio de PDF | Utilitário local para desbloquear PDF sem alterar o arquivo original |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | Barreira de inicialização para automação | Protege ambientes de estações de trabalho contra picos de inicialização |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | Analisador de código-fonte AST | Análise estática de ferramentas e módulos de desktop em Python |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | Ponte de comunicação entre agentes | Adaptadores de mensagens e transporte sem dependências |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | Ponte de comunicação entre agentes | Adaptadores de mensagens e transporte sem dependências |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | Iniciativa guarda-chuva de código aberto para desktop | Estrutura comum para padrões, governança e empacotamento |
 
 <a id="discovery-context"></a>

@@ -198,7 +198,7 @@ SoftwareCenter входит в более широкую коллекцию на
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | Помощник по паролям и разблокировке PDF | Локальная утилита для разблокировки PDF без изменения исходного файла |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | Шлюз запуска автоматизаций | Защищает настольные рабочие среды от всплесков одновременного запуска |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | Анализатор исходного кода на AST | Статический анализ инструментов и модулей для настольных приложений Python |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | Мост связи между агентами | Адаптеры обмена сообщениями и транспорта без зависимостей |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | Мост связи между агентами | Адаптеры обмена сообщениями и транспорта без зависимостей |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | Объединение open-source-продуктов для настольных систем | Стандарты, управление проектами и упаковка |
 
 <a id="discovery-context"></a>

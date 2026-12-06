@@ -198,7 +198,7 @@ sequenceDiagram
 | [`USR_PDFunlock`](https://github.com/doc-bricks/USR_PDFunlock) | `doc-bricks` | أداة كلمات مرور PDF وفتحه | أداة محلية لفتح PDF دون تغيير الملف الأصلي |
 | [`safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | `dev-bricks` | بوابة بدء الأتمتة | تحمي بيئات محطات عمل سطح المكتب من طفرات بدء التشغيل |
 | [`MethodenAnalyser`](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | محلل شفرة مصدر AST | تحليل ساكن لأدوات ووحدات سطح المكتب المكتوبة بـ Python |
-| [`connectors`](https://github.com/ellmos-ai/connectors) | `ellmos-ai` | جسر اتصال الوكلاء | موائمات مراسلة ونقل بلا تبعيات |
+| [`connectors`](https://github.com/open201miles/connectors) | `ellmos-ai` | جسر اتصال الوكلاء | موائمات مراسلة ونقل بلا تبعيات |
 | [`open-bricks`](https://github.com/open-bricks) | `open-bricks` | مظلة منتجات سطح المكتب مفتوحة المصدر | مظلة للمعايير والحوكمة والتغليف |
 
 <a id="discovery-context"></a>
